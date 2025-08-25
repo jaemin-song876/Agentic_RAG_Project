@@ -1,0 +1,15 @@
+# venv / cache / notebooks
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# dotenv & local configs
+.env
+*.env
+.env.*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
